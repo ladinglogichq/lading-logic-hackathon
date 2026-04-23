@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "skills": {
+    "arxiv-search": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "ab65a00e77d592c2647c80bcb7d9ff5a316dbaa4260a26904df0d31d68ce0f96"
+    },
+    "blog-post": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "4a695b9be73d15798cf887a5c55732a8247e4926d2ce3d844c97ae57c44bb3f2"
+    },
+    "code-review": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "94617ce916d323f41849953713d2dfecdd6a97c0c8bf2eb6483ee556ef6c10f4"
+    },
+    "coding-prefs": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "2069cde57ab1459e309ab2f25a25b4143576dbb86119f7d0d30637c3dadf0735"
+    },
+    "competitor-analysis": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "4d4a32f17e790ea217f66fdb10184b2beba8c7ef2a98c9422124a5009c3f9dd3"
+    },
+    "cudf-analytics": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "e7ed2a584dc7cbfb8815b67ab959118464744978d3e6f79ea5cee44038aba8a7"
+    },
+    "cuml-machine-learning": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "4f737577882391baed64cd085c4e92b8bf799e8003a40a78bc5b32421798bb59"
+    },
+    "data-visualization": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "2deb6dbf6802b268eb6482e3c2b8f400205c976aab404a43619fc458646b1b07"
+    },
+    "gpu-document-processing": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "a1957a55ac227c88b4be0b74ef0aee85e17c69d6b2d3aec8e0cd5fb5cef9f062"
+    },
+    "langgraph-docs": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "623b8c10cbb70f70ea875d1b0901f0fb0e174a837c2d6d10707627a46ae30631"
+    },
+    "planning": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "ca6dc1d3c2b4aea8ae14a58655f9fa31c97b6a5e20c23e89578d57cfa85034ed"
+    },
+    "query-writing": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "4191553d476ea7920f41bef93806f448eec1fef259bcc4d7719e5f1093544191"
+    },
+    "remember": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "028ba3f60f046936429fec542d43aa2efbfa09573b26adfc0d02191f75d95b33"
+    },
+    "schema-exploration": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "e845597c973632a8482b0b1e1c3692df86539f1665c67a7aedc3ea80ce292ec5"
+    },
+    "skill-creator": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "982bd0e6f248c0e6623149ecd36bcaba44ce2bc410138d8186b13c30268406b4"
+    },
+    "social-media": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "ede71a9ae8de94bb9c4b633fb087a760b20ecb5fd4d0266f6ddd8934e03fbd84"
+    },
+    "web-research": {
+      "source": "langchain-ai/deepagents",
+      "sourceType": "github",
+      "computedHash": "2b66d5db8c8d70474e70638f437f324fb3af3724b71bf8501e48c8004e70e677"
+    }
+  }
+}

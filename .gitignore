@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+agents/.venv/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Environment variables
+.env
+frontend/.env
+agents/.env
+supabase/functions/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Supabase local dev
+supabase/.branches/
+supabase/.temp/

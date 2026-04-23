@@ -1,0 +1,8 @@
+[functions.compliance-extract]
+verify_jwt = false
+
+[functions.risk-assess]
+verify_jwt = false
+
+[functions.sanctions-screen]
+verify_jwt = false
